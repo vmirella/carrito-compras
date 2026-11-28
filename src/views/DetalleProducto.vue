@@ -24,6 +24,7 @@
               <v-img
                 v-if="product?.imagen"
                 :src="getAssetUrl(product.imagen)"
+                :alt="`Imagen de ${product.nombre}`"
                 aspect-ratio="1"
                 cover
                 class="rounded-lg"
@@ -58,6 +59,7 @@
                     v-model="size"
                     :items="sizes"
                     label="Elige tu talla"
+                    aria-label="Talla del producto"
                     variant="outlined"
                     density="comfortable"
                   />
@@ -72,6 +74,8 @@
                     type="number"
                     min="1"
                     max="10"
+                    label="Cantidad"
+                    aria-label="Cantidad del producto"
                     variant="outlined"
                     density="comfortable"
                   />
