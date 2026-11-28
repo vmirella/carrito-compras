@@ -119,7 +119,12 @@
               }"
             >
               <!-- IMAGE -->
-              <v-img :src="getAssetUrl(product.imagen)" aspect-ratio="1" cover>
+              <v-img
+                :src="getAssetUrl(product.imagen)"
+                :alt="`Imagen de ${product.nombre}`"
+                aspect-ratio="1"
+                cover
+              >
                 <template #placeholder>
                   <v-row class="fill-height align-center justify-center">
                     <v-progress-circular indeterminate />

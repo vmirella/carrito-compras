@@ -38,6 +38,7 @@
                 >
                   <v-img
                     :src="getAssetUrl(category.imagen)"
+                    :alt="`Categoría ${category.nombre}`"
                     height="200"
                     cover
                     class="align-end justify-center"
@@ -77,7 +78,12 @@
                     query: { product: product.nombre }
                   }"
                 >
-                  <v-img :src="getAssetUrl(product.imagen)" height="250" cover />
+                  <v-img
+                    :src="getAssetUrl(product.imagen)"
+                    :alt="`Imagen de ${product.nombre}`"
+                    height="250"
+                    cover
+                  />
 
                   <v-card-title class="text-center">
                     <!-- NOMBRE -->

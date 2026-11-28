@@ -24,7 +24,12 @@
 
       <!-- IMAGE -->
       <template #[`item.image`]="{ item }">
-        <v-img :src="getAssetUrl(item.image)" max-width="80" class="mx-auto" />
+        <v-img
+          :src="getAssetUrl(item.image)"
+          :alt="`Imagen de ${item.name}`"
+          max-width="80"
+          class="mx-auto"
+        />
       </template>
 
       <!-- NAME -->
@@ -36,11 +41,21 @@
 
       <template #[`item.quantity`]="{ item }">
         <div class="d-flex align-center justify-center">
-          <v-btn icon="mdi-minus" size="small" @click="cartStore.decreaseQty(item.key)" />
+          <v-btn
+            icon="mdi-minus"
+            size="small"
+            :aria-label="`Disminuir cantidad de ${item.name}`"
+            @click="cartStore.decreaseQty(item.key)"
+          />
 
           <span class="mx-2">{{ item.quantity }}</span>
 
-          <v-btn icon="mdi-plus" size="small" @click="cartStore.increaseQty(item.key)" />
+          <v-btn
+            icon="mdi-plus"
+            size="small"
+            :aria-label="`Aumentar cantidad de ${item.name}`"
+            @click="cartStore.increaseQty(item.key)"
+          />
         </div>
       </template>
 
@@ -53,6 +68,7 @@
           icon="mdi-delete"
           color="error"
           size="small"
+          :aria-label="`Eliminar ${item.name} del carrito`"
           @click="cartStore.removeProduct(item.key)"
         />
       </template>

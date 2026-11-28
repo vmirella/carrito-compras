@@ -79,28 +79,29 @@
 
     <!-- MOBILE -->
     <div class="d-flex d-md-none align-center ga-1">
-      <v-btn icon size="small" @click="searchDialog = true">
+      <v-btn icon size="small" aria-label="Buscar productos" @click="searchDialog = true">
         <v-icon icon="mdi-magnify" />
       </v-btn>
 
-      <v-btn icon size="small" to="/cart">
+      <v-btn icon size="small" to="/cart" aria-label="Abrir carrito">
         <v-badge :content="displayCount" :model-value="countCart > 0" color="primary">
           <v-icon icon="mdi-cart-outline" />
         </v-badge>
       </v-btn>
 
-      <v-btn icon size="small" @click="drawer = true">
+      <v-btn icon size="small" aria-label="Abrir menú" @click="drawer = true">
         <v-icon icon="mdi-menu" />
       </v-btn>
     </div>
   </v-app-bar>
 
   <!-- SEARCH MOBILE -->
-  <v-dialog v-model="searchDialog" width="90%">
+  <v-dialog v-model="searchDialog" width="90%" aria-label="Buscar productos">
     <v-card class="pa-4">
       <v-text-field
         v-model="search"
-        placeholder="Buscar productos..."
+        label="Buscar productos"
+        placeholder="Nombre del producto"
         autofocus
         append-inner-icon="mdi-magnify"
         @keyup.enter="handleSearch"
