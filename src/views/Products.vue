@@ -124,6 +124,7 @@
                 :alt="`Imagen de ${product.nombre}`"
                 aspect-ratio="1"
                 cover
+                loading="lazy"
               >
                 <template #placeholder>
                   <v-row class="fill-height align-center justify-center">
