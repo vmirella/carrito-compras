@@ -27,6 +27,7 @@
                 :alt="`Imagen de ${product.nombre}`"
                 aspect-ratio="1"
                 cover
+                loading="lazy"
                 class="rounded-lg"
               />
             </v-col>

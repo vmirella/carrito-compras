@@ -41,6 +41,7 @@
                     :alt="`Categoría ${category.nombre}`"
                     height="200"
                     cover
+                    loading="lazy"
                     class="align-end justify-center"
                   >
                     <v-card-title
@@ -83,6 +84,7 @@
                     :alt="`Imagen de ${product.nombre}`"
                     height="250"
                     cover
+                    loading="lazy"
                   />
 
                   <v-card-title class="text-center">

@@ -1,9 +1,10 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
-import DetalleProducto from '@/views/DetalleProducto.vue'
-import Products from '@/views/Products.vue'
-import Login from '@/views/Login.vue'
-import Home from '@/views/Home.vue'
-import Cart from '@/views/Cart.vue'
+
+const DetalleProducto = () => import('@/views/DetalleProducto.vue')
+const Products = () => import('@/views/Products.vue')
+const Login = () => import('@/views/Login.vue')
+const Home = () => import('@/views/Home.vue')
+const Cart = () => import('@/views/Cart.vue')
 
 const routes = [
   {

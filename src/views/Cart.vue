@@ -29,6 +29,7 @@
           :alt="`Imagen de ${item.name}`"
           max-width="80"
           class="mx-auto"
+          loading="lazy"
         />
       </template>
 
